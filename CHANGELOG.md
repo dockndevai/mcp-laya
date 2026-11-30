@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-11-30
+
+### Maintenance
+- Weekly dependency/security maintenance. `pip-audit` against the resolved dev environment found no
+  vulnerabilities in direct dependencies (the stock venv's `pip`/`setuptools` carried several advisories;
+  not a `pyproject.toml` pin, fixed by upgrading the build tooling itself). No outdated direct pins.
+- Bumped GitHub Actions to their latest majors: `actions/checkout` v4 → v7, `actions/setup-python` v5 →
+  v7, `github/codeql-action/{init,analyze}` v3 → v4, `softprops/action-gh-release` v2 → v3 (ci.yml,
+  codeql.yml, registry-publish.yml, release.yml).
+
 ## [0.1.5] - 2026-11-23
 
 ### Fixed
